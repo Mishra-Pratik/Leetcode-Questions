@@ -10,6 +10,10 @@
 | **Runtime** | 1 ms |
 | **Memory** | 11.8 MB |
 
+## Approach
+
+use ans.push_back()
+
 ## Problem Description
 
 <p>Given an integer <code>n</code>, return <em>a string array </em><code>answer</code><em> (<strong>1-indexed</strong>) where</em>:</p>
