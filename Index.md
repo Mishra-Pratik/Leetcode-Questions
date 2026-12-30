@@ -10,3 +10,6 @@ All solved problems organized by pattern/category.
 ## If-else
 - [Number of Steps to Reduce a Number to Zero](./LeetCode/Easy/Number%20of%20Steps%20to%20Reduce%20a%20Number%20to%20Zero) - *Easy*
 - [Fizz Buzz](./LeetCode/Easy/Fizz%20Buzz) - *Easy*
+
+## Uncategorized
+- [Richest Customer Wealth](./LeetCode/Easy/Richest%20Customer%20Wealth) - *Easy*
