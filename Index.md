@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Arrays & Hashing
+- [Remove Element](./LeetCode/Easy/Remove%20Element) - *Easy*
 - [Running Sum of 1d Array](./LeetCode/Easy/Running%20Sum%20of%201d%20Array) - *Easy*
 - [Concatenation of Array](./LeetCode/Easy/Concatenation%20of%20Array) - *Easy*
 
